@@ -11,7 +11,8 @@
 ### Server.js
 ![image](https://github.com/user-attachments/assets/483c99b6-edce-426c-8473-dab6842d5fbc)
 
-# NewReleases.js
+# Books output to screen
+### NewReleases.js
 ![image](https://github.com/user-attachments/assets/e30055f9-daa0-4c5c-8d8c-d7ae3f48dd84)
 ![image](https://github.com/user-attachments/assets/a9eb47e3-5030-487c-b6a4-f4a9f5d9adbf)
  how the books are displayed 
