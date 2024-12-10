@@ -11,13 +11,19 @@
 ### Server.js
 ![image](https://github.com/user-attachments/assets/483c99b6-edce-426c-8473-dab6842d5fbc)
 
+
 # Books output to screen
 ### NewReleases.js
 ![image](https://github.com/user-attachments/assets/e30055f9-daa0-4c5c-8d8c-d7ae3f48dd84)
-![image](https://github.com/user-attachments/assets/a9eb47e3-5030-487c-b6a4-f4a9f5d9adbf)
  how the books are displayed 
-### BookItems.js
-![image](https://github.com/user-attachments/assets/2ade0db7-64aa-4848-bcc9-c80b07acf262)
-
 ### Books.js
-![image](https://github.com/user-attachments/assets/087a147b-0295-4064-8c56-352999a40e25)
+![image](https://github.com/user-attachments/assets/5cca5d64-6d3d-4951-a84b-afa0476b0c0c)
+
+
+# Add to favourites 
+### BookItems.js
+![image](https://github.com/user-attachments/assets/a9eb47e3-5030-487c-b6a4-f4a9f5d9adbf)
+
+
+
+
