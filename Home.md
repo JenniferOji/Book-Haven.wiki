@@ -1,1 +1,1 @@
-Welcome to Book Haven !
+Welcome to the Book Haven Wiki!
