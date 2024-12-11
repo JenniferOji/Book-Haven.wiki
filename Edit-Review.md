@@ -1,4 +1,4 @@
-The 'Edit Review' page allows you to update a pre-existing review when the "Edit" button is clicked on a review in the 'My Reviews' Page.
+The 'Edit Review' Page allows you to update a pre-existing review when the "Edit" button is clicked on a review in the 'My Reviews' Page.
 This loads the current review values into the input boxes. 
 
 Here you can update the Book:
