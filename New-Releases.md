@@ -5,6 +5,7 @@ The New Releases page is where you can discover the latest books and read their 
 
 ## How can I filter which books show on screen?
 Click on the "All Books" button (located at the top of the screen), and it will reveal a drop-down menu of genres you can select from.
+
 ![image](https://github.com/user-attachments/assets/4fbbcbf5-efeb-4a32-9af3-4e21a2ffcaec)
 
 Once you select a genre, the screen will instantly update and show the books of the specified genre like so:
