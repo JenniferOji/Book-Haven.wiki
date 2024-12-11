@@ -2,7 +2,7 @@
 
 ![image](https://github.com/user-attachments/assets/9e954cdf-439f-4aee-b429-53d42a4f06bb)
 
-## How do I submit a review 
+## How do I submit a review? 
 To leave a review, fill in the 3 input boxes of;
   - 'Add Book Title' : The title of the book
   - 'Add Book Review' : Your thoughts and opinions about the book
