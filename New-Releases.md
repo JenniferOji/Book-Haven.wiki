@@ -4,26 +4,3 @@
 # Filter 
 ![image](https://github.com/user-attachments/assets/2bf3aaf9-ca41-42a9-ac70-cb4dd83eba41)
 
-### NewReleases.js
-![image](https://github.com/user-attachments/assets/4943892e-e668-420a-b11a-1843a0a10b44)
-![image](https://github.com/user-attachments/assets/e850b9c7-1332-488c-82f9-3a9a3edb0912)
-
-### Server.js
-![image](https://github.com/user-attachments/assets/483c99b6-edce-426c-8473-dab6842d5fbc)
-
-
-# Books output to screen
-### NewReleases.js
-![image](https://github.com/user-attachments/assets/e30055f9-daa0-4c5c-8d8c-d7ae3f48dd84)
- how the books are displayed 
-### Books.js
-![image](https://github.com/user-attachments/assets/5cca5d64-6d3d-4951-a84b-afa0476b0c0c)
-
-
-# Add to favourites 
-### BookItems.js
-![image](https://github.com/user-attachments/assets/a9eb47e3-5030-487c-b6a4-f4a9f5d9adbf)
-
-
-
-
