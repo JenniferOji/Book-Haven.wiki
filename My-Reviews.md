@@ -1,4 +1,4 @@
-''My Reviews' is a collection of all the reviews the user has left by submitting a review on the 'Add Review' Page.
+'My Reviews' is a collection of all the reviews the user has left by submitting a review on the 'Add Review' Page.
 
 ![image](https://github.com/user-attachments/assets/15a001c6-683b-4577-87d1-04ec81538716)
 
