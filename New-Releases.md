@@ -3,7 +3,7 @@ The New Releases page is where you can discover the latest books and read their 
 ![image](https://github.com/user-attachments/assets/1c652411-9172-43ed-af73-6dfcdd2554b9)
 
 
-## How can I filter which books show on screen?
+## How can I filter which books show on screen ?
 Click on the "All Books" button (located at the top of the screen), and it will reveal a drop-down menu of genres you can select from.
 
 ![image](https://github.com/user-attachments/assets/4fbbcbf5-efeb-4a32-9af3-4e21a2ffcaec)
