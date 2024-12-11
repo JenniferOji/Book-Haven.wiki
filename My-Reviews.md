@@ -4,8 +4,14 @@
 
 ## How do I edit my review ?
 To edit a review, simply click on the "Edit" button on the review you wish to edit.
-![image](https://github.com/user-attachments/assets/321546fa-5633-49ad-ab28-e9704d1abe83)
+
+![image](https://github.com/user-attachments/assets/ad3be7e9-0447-4bb6-93d3-decd2178fa3e)
+
+When you press the edit button a review it will t
+![image](https://github.com/user-attachments/assets/45e42462-45d7-4449-a4bf-b74fa14c8a70)
+
 
 ## How do I delete a review ?
 To delete a review, simply click on the "Delete" button on the review you wish to delete.
-![image](https://github.com/user-attachments/assets/8a59156c-c26d-4793-8cdb-ddfb1c50a39e)
+
+![image](https://github.com/user-attachments/assets/aa5ee9ac-41ad-4256-9e02-66656596a558)
