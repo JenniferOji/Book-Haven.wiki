@@ -7,7 +7,7 @@ To edit a review, simply click on the "Edit" button on the review you wish to ed
 
 ![image](https://github.com/user-attachments/assets/ad3be7e9-0447-4bb6-93d3-decd2178fa3e)
 
-When you press the "Edit" button on a review it will bring you to the 'Edit Review' Page, which loads your current review values into the input boxes. 
+When you press the "Edit" button on a review it will bring you to the 'Edit Review' Page, which loads the current review values into the input boxes. 
 Here you can update the Book:
 - Title
 - Review
