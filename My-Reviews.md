@@ -11,11 +11,6 @@ When you press the "Edit" button on a review it will bring you to the 'Edit Revi
 
 https://github.com/JenniferOji/Book-Haven/wiki/Edit-Review
 
-![image](https://github.com/user-attachments/assets/68819b35-479b-4383-9679-5c83e288419a)
-
-## How do I update a review?
-once youre happy with the changes, click on the "Update Review" Button
-![image](https://github.com/user-attachments/assets/cbed7ab2-a52f-4381-87fb-d8c9b550860a)
 
 ## How do I delete a review?
 To delete a review, simply click on the "Delete" button on the review you wish to delete.
