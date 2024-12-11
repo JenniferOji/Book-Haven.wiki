@@ -13,8 +13,8 @@ Once you select a genre, the screen will instantly update and show the books of 
 
 ## How can I add a book to my favourites list ?
 To add a book to your favourites simply click the "Add To Favourites" button (located on every book displayed on the screen).
-![image](https://github.com/user-attachments/assets/9716a10e-b9a6-4353-b204-d798c1a7bf6f)
 
+![image](https://github.com/user-attachments/assets/fe46fe69-0c4a-4d60-ae4b-73e45538286e)
 
 
 
