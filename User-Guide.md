@@ -26,7 +26,8 @@ This is a more detailed user guide than in the ReadMe !
 **8.**  Type: node server.js / nodemon server.js in the command prompt - to run the server
 ![image](https://github.com/user-attachments/assets/7476efd5-3222-4d42-a2c8-2384c15799da)
 
-**9.**  **Go back to the first command prompt**
+**9.**  **GO BACK TO THE FIRST COMMAND PROMPT**
+        Type: npm start - to deploy the app
 ![image](https://github.com/user-attachments/assets/b3223276-e238-4533-a573-ac3dbd7e6b85)
 
 
