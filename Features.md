@@ -9,7 +9,11 @@ Click on the "All Books" button, and it will reveal a drop-down menu of genres y
 Once you select a genre, the screen will instantly update and show the books of the specified genre like so:
 ![image](https://github.com/user-attachments/assets/8583cb70-6ea5-43d5-ac97-b6e132b571a5)
 
-## How can I add a book to my favourites list ?
-To add a book to your favourites simply click the "Add To Favourites" button (located on every book displayed on the screen).
+## Stars that reflect the users rating
 
-![image](https://github.com/user-attachments/assets/fe46fe69-0c4a-4d60-ae4b-73e45538286e)
+- When the user enters their rating on the 'Add Review' Page there are cases in the code that returns an imagine reflecting the rating.
+
+![image](https://github.com/user-attachments/assets/b76f702e-765f-4f10-94c5-d9d2fc21903d)
+![image](https://github.com/user-attachments/assets/0b06cd55-efd6-4744-95f5-79bc4b61051e)
+
+
