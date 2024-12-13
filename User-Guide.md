@@ -10,7 +10,7 @@ This is a more detailed user guide than in the ReadMe !
 **3.** git clone https://github.com/JenniferOji/Book-Haven.git
 ![image](https://github.com/user-attachments/assets/bb724363-3e39-4a1a-a8d7-5ffea233bb98)
 
-**4.** type: cd Book-Haven
+**4.** type: cd Book-Haven - to navigate to the projects main directory
 ![image](https://github.com/user-attachments/assets/9f6b4cf2-1541-4ac7-8fd1-16006b9a46ea)
 
 **5.** type: npm install - to install the dependencies 
