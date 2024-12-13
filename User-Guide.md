@@ -1,4 +1,4 @@
-This is a more detailed user guide than in the ReadMe !
+This is a more detailed user guide than in the ReadMe ! **WITHOUT VISUAL STUDIO CODE**
 
 **1.**  Create a folder and highlight the file path 
 ![image](https://github.com/user-attachments/assets/08a61046-3d80-40e7-b283-5625c1df4fa9)
