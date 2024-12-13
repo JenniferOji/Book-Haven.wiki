@@ -7,7 +7,7 @@ This is a more detailed user guide than in the ReadMe !
 
 ![image](https://github.com/user-attachments/assets/3673ded7-54c7-405b-bac0-1ba855e841cf)
 
-**3.** git clone http://gtihub.com/JenniferOji/Book-Haven.git
+**3.** git clone https://github.com/JenniferOji/Book-Haven.git
 ![image](https://github.com/user-attachments/assets/bb724363-3e39-4a1a-a8d7-5ffea233bb98)
 
 **4.** type: cd Book-Haven
