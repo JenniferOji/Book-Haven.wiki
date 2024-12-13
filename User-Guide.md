@@ -4,6 +4,7 @@ This is a more detailed user guide than in the ReadMe !
 ![image](https://github.com/user-attachments/assets/08a61046-3d80-40e7-b283-5625c1df4fa9)
 
 **2.** type: cmd - this opens the command prompt in the folder 
+
 ![image](https://github.com/user-attachments/assets/3673ded7-54c7-405b-bac0-1ba855e841cf)
 
 **3.** git clone http://gtihub.com/JenniferOji/Book-Haven.git
